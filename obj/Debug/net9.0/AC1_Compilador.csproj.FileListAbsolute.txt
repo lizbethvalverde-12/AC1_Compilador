@@ -1,0 +1,15 @@
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\bin\Debug\net9.0\AC1_Compilador.exe
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\bin\Debug\net9.0\AC1_Compilador.deps.json
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\bin\Debug\net9.0\AC1_Compilador.runtimeconfig.json
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\bin\Debug\net9.0\AC1_Compilador.dll
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\bin\Debug\net9.0\AC1_Compilador.pdb
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.AssemblyInfoInputs.cache
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.AssemblyInfo.cs
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.csproj.CoreCompileInputs.cache
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.sourcelink.json
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.dll
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\refint\AC1_Compilador.dll
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.pdb
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\AC1_Compilador.genruntimeconfig.cache
+C:\Users\peter\OneDrive\Datos adjuntos\Desktop\AC1_Compilador\AC1_Compilador\obj\Debug\net9.0\ref\AC1_Compilador.dll
